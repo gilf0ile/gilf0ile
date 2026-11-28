@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Journey: IJCTF Champions 2020, Team bi0s 2020 to 2022, Black Hat USA Student Scholarship 2021, Traboda CyberLabs 2022 to 2025, AfterQuery 2025 to 2026, Loginsoft 2026.">
+  <img src="assets/journey.svg" width="100%" alt="Journey, oldest to newest: Team bi0s 2020 to 2022 (IJCTF Champions 2020, Black Hat USA Student Scholarship 2021), Traboda CyberLabs 2022 to 2025 (intern, software engineer, cyber security engineer), AfterQuery 2025 to 2026, LoginSoft 2026 to present.">
 </p>
 
 <p align="center">
